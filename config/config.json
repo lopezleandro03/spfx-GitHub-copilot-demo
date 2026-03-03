@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "nxp-dashboard-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/nxpDashboard/NxpDashboardWebPart.js",
+          "manifest": "./src/webparts/nxpDashboard/NxpDashboardWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "NxpDashboardWebPartStrings": "lib/webparts/nxpDashboard/loc/{locale}.js"
+  }
+}
